@@ -1,0 +1,28 @@
+<div id="image">Hover over an image below to display here.</div>
+
+<img src="image1.jpg" alt="Beautiful landscape" class="preview" onmouseover="upDate(this)" onmouseout="unDo()">
+<script>
+
+function upDate(previewPic) {
+  console.log("L'événement se déclenche !");
+  console.log(previewPic.alt);
+  console.log(previewPic.src);
+}
+function upDate(previewPic) {
+  let imageDiv = document.getElementById("image");
+
+  
+  imageDiv.innerHTML = previewPic.alt;
+
+  imageDiv.style.backgroundImage = `url('${previewPic.src}')`;
+}
+function unDo() {
+  let imageDiv = document.getElementById("image");
+
+  imageDiv.style.backgroundImage = "url('')";
+  imageDiv.innerHTML = "Hover over an image below to display here.";
+}
+
+
+
+</script>
